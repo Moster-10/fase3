@@ -1,0 +1,100 @@
+body {
+  font-family: 'Arial', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #fff8f0;
+  color: #333;
+  line-height: 1.6;
+}
+
+header {
+  background: linear-gradient(90deg, #ff5722, #ff8a65);
+  color: white;
+  text-align: center;
+  padding: 2rem 1rem;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.5rem;
+}
+
+header p {
+  margin-top: 0.5rem;
+  font-style: italic;
+}
+
+.intro {
+  padding: 2rem 1rem;
+  text-align: center;
+}
+
+.intro img {
+  max-width: 350px;
+  border-radius: 10px;
+  margin-top: 1rem;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+}
+
+main {
+  padding: 2rem 1rem;
+}
+
+main h2 {
+  text-align: center;
+  color: #e64a19;
+  margin-bottom: 2rem;
+}
+
+/* Timeline vertical */
+.timeline {
+  position: relative;
+  max-width: 700px;
+  margin: 0 auto;
+  padding-left: 20px;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 50px;
+  top: 0;
+  bottom: 0;
+  width: 4px;
+  background: #ff8a65;
+}
+
+.evento {
+  position: relative;
+  margin-bottom: 2rem;
+  padding-left: 80px;
+}
+
+.evento .fecha {
+  position: relative;
+  left: 0;
+  top: 0;
+  width: 100px;
+  font-weight: bold;
+  color: #000000;
+}
+
+.evento .contenido {
+  background: #ffffff;
+  padding: 1rem;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.evento .contenido h3 {
+  margin-top: 0;
+  color: #d84315;
+}
+
+footer {
+  background: #e64a19;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  margin-top: 2rem;
+}
